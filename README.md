@@ -109,8 +109,18 @@ python src/main.py web
 - Se a página não abrir sozinha, acesse: **[http://localhost:8000](http://localhost:8000)**
 
 ### Funcionalidades da Interface:
+
 - **Demonstração Aleatória:** O backend sorteia uma imagem real de gado do dataset baixado, apresenta a imagem original ao lado dos **Superpixels SLIC** (segmentação baseada em cores) e usa o modelo Random Forest treinado para dizer qual a **Raça Real** e qual a **Raça Predita**.
+  
+  ![Interface do Classificador de Gado](assets/gado.png)
+  
+  ![Detalhe da Segmentação via Superpixels](assets/superpixels.png)
+
 - **Testar com sua imagem:** Você pode fazer upload de uma imagem qualquer, o servidor a segmentará, extrairá as features e o modelo tentará prever a raça.
+
+- **Aba 31 Minutos:** A interface original de demonstração da técnica de segmentação usando personagens da série "31 Minutos" foi mantida na segunda aba para fins educativos e de validação visual.
+  
+  ![Segmentação 31 Minutos](assets/31minutos.png)
 
 ---
 
