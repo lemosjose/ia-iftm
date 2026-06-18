@@ -1,0 +1,27 @@
+[project]
+name = "projeto-final"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.3",
+    "matplotlib>=3.11.0",
+    "numpy>=2.4.6",
+    "poethepoet>=0.46.0",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.9.0",
+    "scikit-learn-intelex>=2026.1.0",
+    "uvicorn>=0.34.0",
+    "python-multipart>=0.0.20",
+    "kagglehub>=1.0.2",
+]
+
+[tool.poe.tasks]
+train = "uv run python src/model/train.py"
+test = "uv run python src/model/test_cattle.py"
+full_slic = "uv run python src/main.py"
+api = "uv run python src/api/main.py"
+vis31 = "uv run python src/model/31minutos.py"
+web = "uv run python src/main.py web"
+

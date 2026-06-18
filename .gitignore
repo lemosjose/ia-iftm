@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Models and data
+models/
+data/cattle-breeds-dataset/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
